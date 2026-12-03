@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produtos cadastrados | Estoque</title><link rel="stylesheet" href="css/estilo.css">
+  <script src="js/listagem.js" defer></script>
+</head>
+<body>
+  <header><div class="nav"><a class="marca" href="index.html">ESTOQUE<span> / LAB</span></a><nav aria-label="Navegação principal"><a href="index.html">Cadastrar</a><a aria-current="page" href="produtos.html">Listar produtos</a></nav></div></header>
+  <main>
+    <p class="eyebrow">LABORATÓRIO DE COMPUTAÇÃO EM NUVEM</p>
+    <h1>Produtos cadastrados</h1><p class="intro">Consulte os registros do MySQL por meio de uma requisição GET à API.</p>
+    <section class="painel" aria-labelledby="titulo-lista">
+      <div class="cabecalho-lista"><h2 id="titulo-lista">Estoque</h2><button id="atualizar" class="secundario" type="button">Atualizar lista</button></div>
+      <p id="mensagem" role="status" aria-live="polite">Carregando produtos...</p>
+      <div class="tabela"><table><thead><tr><th scope="col">ID</th><th scope="col">Produto</th><th scope="col">Preço</th><th scope="col">Quantidade</th></tr></thead><tbody id="corpo-tabela"></tbody></table></div>
+      <div class="acoes"><a class="botao" href="index.html">+ Novo produto</a></div>
+    </section>
+    <aside><span class="metodo">GET</span> <code>/api/produtos</code><p>MySQL → Spring Boot → JavaScript</p></aside>
+  </main>
+  <footer>Projeto didático • Java + Spring Boot + MySQL</footer>
+</body>
+</html>
